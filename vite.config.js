@@ -7,6 +7,6 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
-    base: "/YOUR_REPOSITORY_NAME",
+    base: "/setting_up_github-environmeng",
   plugins: [react()],
 })
