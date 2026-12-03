@@ -7,6 +7,6 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
-    base: "/setting_up_github-environmeng",
+    base: "/setting-up-github-environmeng/",
   plugins: [react()],
 })
